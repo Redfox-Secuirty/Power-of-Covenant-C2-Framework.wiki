@@ -20,7 +20,7 @@ Once the prerequisites are in place, proceed with the installation process:
 
 ![image](https://github.com/Redfox-Secuirty/Power-of-Covenant-C2-Framework/assets/173128884/e0fe48b1-c07d-4218-a753-0b25ffc0b752)
 
-Figure 1: Downloading repository
+`Figure 1: Downloading repository`
 
 Note: Before installing Covenant, we need to set defender Exclusions or Turn off windows defender. Here am adding exclusion to Covenant folder.
 
